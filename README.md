@@ -1,2 +1,23 @@
-# Tic-Tac-Toe-OOP
-C++17 Object-Oriented Tic-Tac-Toe (X-O) game implementing Strategy Pattern, Polymorphism, Inheritance, and Encapsulation with PvP, PvC (Easy, Medium, Hard Minimax), and GUI/Console modes.
+# Tic-Tac-Toe (X-O) Game — OOP Project
+
+**تحت إشراف:** البشمهندسة شهد المحمدي
+
+تطوير لعبة **Tic-Tac-Toe (X-O)** على شبكة `3x3` بلغة **C++17** مع واجهة رسومية (GUI) بالماوس تحافظ على فصل منطق اللعبة بالكامل داخل فئات البرمجة الكائنية (OOP).
+
+## مميزات اللعبة
+- دعم وضعي اللعب: **Player vs Player** و **Player vs Computer**.
+- دعم ثلاثة مستويات صعوبة للكمبيوتر:
+  - **Easy:** حركات عشوائية (`RandomStrategy`).
+  - **Medium:** اقتناص الفوز المباشر ومنع فوز الخصم (`MediumStrategy`).
+  - **Hard:** استخدام خوارزمية **Minimax** (`MinimaxStrategy`).
+- اختيار رمز اللاعب (`X` أو `O`) وتحديد من يبدأ الجولة أولاً.
+- تتبع النقاط عبر الجولات مع إمكانية بدء جولة جديدة (**New Round**) أو تصفير النقاط (**Reset Score**).
+- التحقق من صحة الحركات واكتشاف الفوز والتعادل.
+
+## مفاهيم وتصميم OOP
+- **Board:** تمثيل الشبكة `3x3`، وضع الرموز، التحقق من الفوز والتعادل، وإعادة الضبط.
+- **Player (Abstract):** واجهة مشتركة للاعبين مع دالة `chooseMove(board)` والرمز.
+- **HumanPlayer & ComputerPlayer:** تطبيق الوراثة وتعدد الأشكال (**Polymorphism**) ونمط الاستراتيجية (**Strategy Pattern**).
+- **Strategy Interface:** واجهة موحدة لاختيار حركة الكمبيوتر مع فئات `RandomStrategy` و`MediumStrategy` و`MinimaxStrategy`.
+- **Game:** إدارة الأدوار، حالة اللعبة، النقاط، وحلقة اللعب الرئيسية مع التغليف (**Encapsulation**).
+
